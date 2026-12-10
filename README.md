@@ -1,0 +1,1 @@
+# aspire-foundry-global-ai-lima-2026
