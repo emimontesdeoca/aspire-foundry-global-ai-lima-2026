@@ -4,9 +4,9 @@ theme: default
 paginate: true
 transition: fade
 size: 16:9
-lang: en
-title: "Aspire + Microsoft Foundry: one model, one AppHost, zero keys"
-description: "A minimal ASP.NET Core API that generates a story with gpt-6-luna on Microsoft Foundry, wired with Aspire. .NET Conf 2026, Cloud Experts Group."
+lang: es
+title: "Aspire + Microsoft Foundry: un modelo, un AppHost, cero claves"
+description: "Una API mínima de ASP.NET Core que genera una historia con gpt-6-luna en Microsoft Foundry, integrada con Aspire. .NET Conf 2026, Cloud Experts Group."
 header: '<img class="event-logo" src="assets/global-ai-lima-logo.png" alt="Global AI Nights Lima">'
 footer: "Emiliano Montesdeoca · .NET Conf 2026"
 style: |
@@ -177,12 +177,12 @@ style: |
 
 <h1 class="cover-title">Aspire + Microsoft Foundry</h1>
 
-## One model, one AppHost, zero keys
+## Un modelo, un AppHost, cero claves
 
 **Emiliano Montesdeoca del Puerto**
-<p class="event-name">.NET Conf 2026: Building the Next Generation of .NET Applications</p>
+<p class="event-name">.NET Conf 2026: creando la próxima generación de aplicaciones .NET</p>
 
-Cloud Experts Group · November 20 · 6:00 PM PHT
+Cloud Experts Group · 20 de noviembre · 6:00 p. m. PHT
 
 <!--
 TIEMPO: 0:00 – 0:20
@@ -191,7 +191,7 @@ TIEMPO: 0:00 – 0:20
 Objetivo: 20 minutos de contenido y 5 de preguntas. La sesión es de 25 minutos con las preguntas
 incluidas. Las tres demos son el centro de la charla.
 
-Una frase: una minimal API de ASP.NET Core que pide una historia a gpt-6-luna y la devuelve como JSON;
+Una frase: una API mínima de ASP.NET Core que pide una historia a gpt-6-luna y la devuelve como JSON;
 Foundry y la conexión están descritos en el AppHost de Aspire, sin una sola clave.
 
 Agradecer a Cloud Experts Group por organizar el evento y conectar la charla con el futuro de .NET.
@@ -201,24 +201,24 @@ Agradecer a Cloud Experts Group por organizar el evento y conectar la charla con
 
 <!-- _class: bio -->
 
-## Hi, I'm Emi
+## Hola, soy Emi
 
 <div class="bio-layout">
   <div class="bio-copy">
     <ul>
-      <li>Born in Uruguay, Canarian at heart</li>
-      <li>Cloud Solutions Team Lead · Intelequia</li>
-      <li>Microsoft MVP in Developer Technologies since 2022</li>
-      <li>Blogger / wannabe influencer</li>
+      <li>Nacido en Uruguay, canario de corazón</li>
+      <li>Responsable del equipo de soluciones en la nube · Intelequia</li>
+      <li>Microsoft MVP en tecnologías para desarrolladores desde 2022</li>
+      <li>Bloguero / aspirante a influencer</li>
     </ul>
     <div class="bio-badges">
-      <img src="assets/most-active-speaker-2025.svg" alt="Most Active Speaker 2025">
-      <img src="assets/most-active-speaker-2024.svg" alt="Most Active Speaker 2024">
-      <img src="assets/most-active-speaker-2023.svg" alt="Most Active Speaker 2023">
+      <img src="assets/most-active-speaker-2025.svg" alt="Ponente más activo de 2025">
+      <img src="assets/most-active-speaker-2024.svg" alt="Ponente más activo de 2024">
+      <img src="assets/most-active-speaker-2023.svg" alt="Ponente más activo de 2023">
       <img class="mvp" src="assets/microsoft-mvp.png" alt="Microsoft MVP">
     </div>
   </div>
-  <img class="bio-photo" src="https://avatars.githubusercontent.com/u/13499480?v=4" alt="Emi's profile photo">
+  <img class="bio-photo" src="https://avatars.githubusercontent.com/u/13499480?v=4" alt="Foto de perfil de Emi">
 </div>
 
 <!--
@@ -232,12 +232,12 @@ importa es que cualquiera del equipo pueda clonar un repo de IA y ejecutarlo el 
 
 <!-- _class: lead hook -->
 
-<h1>What makes up an application?</h1>
+<h1>¿Qué compone una aplicación?</h1>
 
 <!--
 TIEMPO: 0:45 – 0:55
 
-Pregunta al público: "What makes up an application?" Dejar unos segundos para que piensen; todavía
+Pregunta al público: "¿Qué compone una aplicación?" Dejar unos segundos para que piensen; todavía
 no responder.
 -->
 
@@ -245,24 +245,24 @@ no responder.
 
 <!-- _class: components -->
 
-## An application is more than code
+## Una aplicación es más que código
 <br>
 <div class="component-grid">
-  <div class="component-card">Services</div>
-  <div class="component-card">API keys &amp; secrets</div>
-  <div class="component-card">Database</div>
-  <div class="component-card">Environments</div>
-  <div class="component-card">Local development</div>
-  <div class="component-card">Deployment</div>
-  <div class="component-card">AI models</div>
-  <div class="component-card">Roles &amp; permissions</div>
-  <div class="component-card">Configuration</div>
-  <div class="component-card">Networking</div>
-  <div class="component-card">Observability</div>
+  <div class="component-card">Servicios</div>
+  <div class="component-card">Claves de API y secretos</div>
+  <div class="component-card">Base de datos</div>
+  <div class="component-card">Entornos</div>
+  <div class="component-card">Desarrollo local</div>
+  <div class="component-card">Despliegue</div>
+  <div class="component-card">Modelos de IA</div>
+  <div class="component-card">Roles y permisos</div>
+  <div class="component-card">Configuración</div>
+  <div class="component-card">Redes</div>
+  <div class="component-card">Observabilidad</div>
   <div class="component-card">CI/CD</div>
 </div>
 <br>
-<p class="component-transition">We just want to build an app. Why are we already running into problems?</p>
+<p class="component-transition">Solo queremos crear una aplicación. ¿Por qué ya nos encontramos con problemas?</p>
 
 <!--
 TIEMPO: 0:55 – 1:10
@@ -274,23 +274,23 @@ antes de escribir código útil.
 
 ---
 
-## The problem
+## El problema
 
-Every AI app needs the same setup before useful code:
+Antes de escribir código útil, toda aplicación de IA necesita la misma preparación:
 
-1. Create Foundry and deploy both models in the portal.
-2. Copy endpoints and deployment names into config; keys end up in `appsettings.json`, Slack or someone's `.env`.
-3. Write down the steps so the next person repeats them.
+1. Crear Foundry y desplegar ambos modelos desde el portal.
+2. Copiar los endpoints y nombres de despliegue en la configuración; las claves terminan en `appsettings.json`, Slack o el archivo `.env` de alguien.
+3. Documentar los pasos para que la siguiente persona pueda repetirlos.
 
-**Works once. For one person. The next clone starts from zero.**
+**Funciona una vez, para una persona. El siguiente clon parte de cero.**
 
 <!--
 TIEMPO: 1:10 – 2:30
 
-Pregunta al chat: ¿quién ha pegado alguna vez una API key en appsettings "solo para probar"?
+Pregunta al chat: ¿quién ha pegado alguna vez una clave de API en appsettings "solo para probar"?
 Esperar dos segundos. Todos.
 
-Esto lo hemos hecho todos. Como Team Lead, lo que me preocupa no es el portal: es que los pasos
+Esto lo hemos hecho todos. Como responsable de equipo, lo que me preocupa no es el portal: es que los pasos
 vivan en la cabeza de una persona, que las claves se muevan por el chat y que el siguiente repita
 todo. Aspire deja esa infraestructura descrita en el AppHost.
 -->
@@ -299,17 +299,17 @@ todo. Aspire deja esa infraestructura descrita en el AppHost.
 
 <!-- _class: compact-logo -->
 
-## What Aspire is
+## Qué es Aspire
 
 <div class="cols">
 <div>
 
-**A code-first way to describe your app and everything around it.**
+**Una forma de describir en código tu aplicación y todo lo que la rodea.**
 
-- **AppHost**: a C# file with your projects, databases, AI models…
-- **`aspire run`**: starts everything, wires it together
-- **Dashboard**: resources, logs, traces
-- **`aspire deploy`**: the same model, to Azure
+- **AppHost**: un archivo C# con tus proyectos, bases de datos, modelos de IA…
+- **`aspire run`**: inicia todos los recursos y los conecta
+- **Panel**: recursos, registros y trazas
+- **`aspire deploy`**: el mismo modelo, en Azure
 
 </div>
 <div>
@@ -346,13 +346,13 @@ El ejemplo de Postgres es solo para la idea.
 
 ---
 
-## What happens on `aspire run`
+## Qué ocurre al ejecutar `aspire run`
 
-1. Reads the AppHost: **what** exists and **who needs what**
-2. Creates the Azure resources that don't exist yet (first run only)
-3. Gives you **roles**, not keys, on those resources
-4. Starts your projects with the connection info as **environment variables**
-5. Opens the **dashboard**: resources, console, structured logs, traces
+1. Lee el AppHost: **qué** existe y **quién necesita qué**
+2. Crea los recursos de Azure que aún no existen (solo la primera vez)
+3. Te asigna **roles**, no claves, en esos recursos
+4. Inicia tus proyectos y les pasa la información de conexión como **variables de entorno**
+5. Abre el **panel**: recursos, consola, registros estructurados y trazas
 
 <!--
 TIEMPO: 4:00 – 5:00
@@ -366,26 +366,26 @@ autenticación local desactivada y Aspire asigna los roles. No existe ninguna cl
 
 <!-- _class: lead hook -->
 
-<h1>It's demo time</h1>
+<h1>¡Hora de la demo!</h1>
 
 <!--
 TIEMPO: 5:00 – 19:25
 
-DEMO 1 · Run locally (`aspire run`) · 5:00–12:25
+DEMO 1 · Ejecución local (`aspire run`) · 5:00–12:25
 Antes de empezar: Foundry y el despliegue story YA creados (aspire run de la mañana), az login
 hecho.
 Guion:
-- Dashboard → Resources. Señalar foundry y story (en Azure), y web (en mi máquina).
+- Panel → Recursos. Señalar foundry y story (en Azure), y web (en mi máquina).
 - web → Environment. Buscar "KEY": no hay. Solo URI y nombres de despliegue.
 - Abrir `src/Web/Web.http` y enviar POST `/api/stories` con la idea del faro.
 - Mostrar el JSON con el texto devuelto por gpt-6-luna.
 Si falla: un intento de un minuto, luego vídeo de respaldo.
 
-DEMO 2 · Observability · 12:25–13:55
+DEMO 2 · Observabilidad · 12:25–13:55
 Abrir la traza del POST. Enseñar el span de chat de gpt-6-luna. Esto sale de ServiceDefaults y del
 switch de telemetría del SDK de OpenAI; no he escrito nada de telemetría a mano.
 
-DEMO 3 · Now in Azure (`aspire deploy`) · 13:55–19:25
+DEMO 3 · Ahora en Azure (`aspire deploy`) · 13:55–19:25
 NO desplegar en directo desde cero: tarda varios minutos. Plan: lanzar `aspire deploy` y enseñar
 la salida mientras habla, o enseñar el despliegue de la mañana (consola + URL pública).
 Pedir otra historia en la URL pública. Punto clave: el mismo código, ninguna clave; ahora la
@@ -395,14 +395,14 @@ Si falla: vídeo de respaldo del deploy.
 
 ---
 
-## Summary
+## Resumen
 
-- **AppHost:** `AddFoundry`, `AddDeployment`, `AddDotnetProject` and `WithReference`.
-- **Web:** Minimal API, `DefaultAzureCredential`; no keys.
-- **Run locally:** `aspire run`.
-- **Deploy to Azure:** `aspire deploy`.
+- **AppHost:** `AddFoundry`, `AddDeployment`, `AddDotnetProject` y `WithReference`.
+- **Web:** API mínima, `DefaultAzureCredential`; sin claves.
+- **Ejecución local:** `aspire run`.
+- **Despliegue en Azure:** `aspire deploy`.
 
-**Repo:** [aspire-foundry-netconf-cloud-experts-2026](https://github.com/emimontesdeoca/aspire-foundry-netconf-cloud-experts-2026)
+**Repositorio:** [aspire-foundry-global-ai-lima-2026](https://github.com/emimontesdeoca/aspire-foundry-global-ai-lima-2026)
 
 <!--
 TIEMPO: 19:25 – 20:00
@@ -415,9 +415,9 @@ La slide para la foto. Terminar el contenido en el minuto 20 y pasar a preguntas
 <!-- _class: lead -->
 <!-- _paginate: false -->
 
-# Thank you
+# Gracias
 
-## Questions?
+## ¿Preguntas?
 
 **Emiliano Montesdeoca**
 linkedin.com/in/emimontesdeoca · @emimontesdeocaa
@@ -438,5 +438,5 @@ Preguntas previsibles:
 - ¿Cuánto cuesta? El modelo se paga por tokens; Container Apps escala a cero.
   Borra el grupo de recursos al terminar.
 
-Si no sabes una respuesta: "I'll answer you on LinkedIn". Y hacerlo.
+Si no sabes una respuesta: "Te responderé por LinkedIn". Y hacerlo.
 -->
